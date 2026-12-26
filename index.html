@@ -6,7 +6,7 @@
   <meta name="color-scheme" content="only light" />
   <meta name="supported-color-schemes" content="light" />
   <meta name="theme-color" content="#201a17" />
-  <title>Bilal &amp; Rabia — Nikkah Ceremony Invitation</title>
+  <title>Bilal &amp; Rabiya — Nikkah Ceremony Invitation</title>
   
   <style>
     *, *::before, *::after {
@@ -934,7 +934,7 @@
 </head>
 <body>
   <div class="stage-wrap">
-    <main class="stage" id="stage" aria-label="Bilal and Rabia animated wedding invitation">
+    <main class="stage" id="stage" aria-label="Bilal and Rabiya animated wedding invitation">
 
       <!-- ── ENVELOPE BACK LINER (behind rising invitation card) ── -->
       <div class="envelope-back-wrap" id="envelopeBack">
@@ -988,7 +988,7 @@
             </div>
             <span class="couple-amp" id="nameAmp">&amp;</span>
             <div class="name-mask">
-              <span class="couple-name second" id="nameRabia">Rabia</span>
+              <span class="couple-name second" id="nameRabia">Rabiya</span>
             </div>
 
             <div class="names-subtitle-wrap" id="namesSubWrap">
@@ -1035,7 +1035,7 @@
                 <circle id="clockDot" cx="18" cy="18" r="1.4" fill="currentColor"/>
               </svg>
               <span class="detail-label">Time</span>
-              <span class="detail-main">3 PM</span>
+              <span class="detail-main">After Zuhar</span>
             </div>
 
             <p class="closing-note" id="closingNote">
@@ -1539,7 +1539,7 @@
       nameAmp.style.opacity = ampP.toFixed(4);
       nameAmp.style.transform = `scale(${lerp(0.68, 1, ampP).toFixed(3)})`;
 
-      // Rabia
+      // Rabiya
       const rabiaP = easeOutQuart(prog(clampedT, 13.0, 14.45));
       nameRabia.style.opacity = rabiaP.toFixed(4);
       nameRabia.style.transform = `translate3d(0, ${lerp(110, 0, rabiaP).toFixed(2)}%, 0)`;
@@ -1569,7 +1569,7 @@
       midSep.style.opacity = sepP.toFixed(4);
       midSep.style.transform = `scaleX(${lerp(0.4, 1, sepP).toFixed(3)})`;
 
-      // Time block + minimalist clock stroke draw (3 PM)
+      // Time block + minimalist clock stroke draw
       const timeP = easeInOutSine(prog(clampedT, 18.85, 20.1));
       timeItem.style.opacity = timeP.toFixed(4);
       timeItem.style.transform = `translate3d(0, ${lerp(2.4, 0, timeP).toFixed(2)}cqw, 0)`;
